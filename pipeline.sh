@@ -18,7 +18,7 @@ RESPOSTA_API=$(curl -s "https://api.frankfurter.app/latest?from=EUR&to=USD")
 CAMBIO_USD=$(echo "$RESPOSTA_API" | jq '.rates.USD')
 
 # 4. Execução do script Python -----------------------------
-CITACAO=$(python3 scraper.py)
+CITACAO=$(python scraper.py)
 
 # 5. Escrita no ficheiro (append, nunca sobrescrever) ------
 {
