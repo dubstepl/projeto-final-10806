@@ -9,7 +9,7 @@
 LOG_FILE="relatorio.log"
 
 # 1. Definir o cabeçalho -----------------------------------
-echo "=== Relatório gerado a: $(date '+%Y-%m-%d %H:%M:%S') ===" > "$LOG_FILE"
+echo "=== Relatório gerado a: $(date '+%Y-%m-%d %H:%M:%S') ===" >> "$LOG_FILE"
 
 # 2. Consumo de API (Frankfurter) --------------------------
 RESPOSTA_API=$(curl -sL "https://api.frankfurter.app/latest?from=EUR&to=USD")
@@ -26,6 +26,6 @@ CITACAO=$(python scraper.py)
     echo ""
     echo "Citação do dia: $CITACAO"
     echo "-----------------------------------------------"
-} >> "$LOG_FILE"
+} >>> "$LOG_FILE"
 
 echo "Pipeline concluído. Ver $LOG_FILE"
