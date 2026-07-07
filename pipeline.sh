@@ -12,7 +12,7 @@ LOG_FILE="relatorio.log"
 echo "=== Relatório gerado a: $(date '+%Y-%m-%d %H:%M:%S') ===" > "$LOG_FILE"
 
 # 2. Consumo de API (Frankfurter) --------------------------
-RESPOSTA_API=$(curl -s "https://api.frankfurter.app/latest?from=EUR&to=USD")
+RESPOSTA_API=$(curl -sL "https://api.frankfurter.app/latest?from=EUR&to=USD")
 
 # 3. Filtragem de JSON com jq -------------------------------
 CAMBIO_USD=$(echo "$RESPOSTA_API" | jq '.rates.USD')
