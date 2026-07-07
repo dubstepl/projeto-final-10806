@@ -26,6 +26,6 @@ CITACAO=$(python scraper.py)
     echo ""
     echo "Citação do dia: $CITACAO"
     echo "-----------------------------------------------"
-} >>> "$LOG_FILE"
+} >> "$LOG_FILE"
 
 echo "Pipeline concluído. Ver $LOG_FILE"
