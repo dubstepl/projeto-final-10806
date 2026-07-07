@@ -1,0 +1,13 @@
+# Ficheiros de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Ambientes virtuais Python (se usares um)
+venv/
+__pycache__/
+*.pyc
+
+# NOTA IMPORTANTE:
+# relatorio.log NÃO está aqui de propósito.
+# O enunciado pede explicitamente que o relatorio.log seja enviado
+# para o repositório como prova de execução.
